@@ -4,7 +4,7 @@ This component implements the geometric modeling and 2D cross-sectional visualiz
 
 ## 📊 Visual Output
 
-The script renders a high-resolution (300 DPI) 2D cross-sectional technical schematic ($Figure$ $S. III. 8$) detailing the electrode assembly and feedthrough interfaces:
+The script renders a high-resolution (300 DPI) 2D cross-sectional technical schematic (*Figure S. III. 8*) detailing the electrode assembly and feedthrough interfaces:
 * **Divergent Rogowski Nozzle Cathode (0 V):** Profiles the longitudinal span ($L_{\mathrm{nozzle}} = 15.0\ \mathrm{mm}$) from the throat radius ($r = 0.932\ \mathrm{mm}$) to the rear plane ($z = -15.0\ \mathrm{mm}$), highlighting the coaxial shielded brazed joint.
 * **Asymmetric Hollow Morin Anode (+50.0 kV):** Maps the variational contour ($a_{\mathrm{anode}} = 10.0\ \mathrm{mm}$) across the inter-electrode gap ($d = 1.6315\ \mathrm{mm}$), anchoring the focal apex $P$ ($r_{\mathrm{ori}} = 0.2154\ \mathrm{mm}$, $E_{\mathrm{peak}} = 0.5\ \mathrm{TV/m}$) and showing the eccentric rear shoulder joint that preserves an unobstructed Faraday cavity.
 * **UHV Feedthrough Stems & Brazing Fillets:** Depicts the tungsten support rods ($\varnothing = 1.70\ \mathrm{mm}$) and concave brazing meniscus geometry ($r_{\mathrm{fillet}} = 0.45\ \mathrm{mm}$) seated flush at the exact joint intersections.
